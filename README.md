@@ -1,1 +1,1 @@
-> stupid little thingymajig that bothers you at random times of day! serves no purpose.
+hello i have come to bother you. please accept custom sprites to bother you.
